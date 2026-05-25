@@ -8,5 +8,14 @@ public class App {
         HelloWorld bean =
                 (HelloWorld) applicationContext.getBean("helloworld");
         System.out.println(bean.getMessage());
+
+        HelloWorld bean2 =
+                (HelloWorld) applicationContext.getBean("helloworld");
+        System.out.println(bean.getMessage());
+        System.out.println(bean == bean2);
+
+        Cat cat1 = (Cat) applicationContext.getBean("getCat");
+        Cat cat2 = (Cat) applicationContext.getBean("getCat");
+        System.out.println(cat1.equals(cat2));
     }
 }
